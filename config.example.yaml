@@ -1,0 +1,6 @@
+server_name: "Your Discord Server"
+channels:
+  - "channel-one"
+  - "channel-two"
+summary_description: "student discussions for content strategy"
+delivery_day: "Friday"

@@ -1,0 +1,8 @@
+*.json
+*.html
+*.db
+summaries/
+.env
+config.yaml
+__pycache__/
+*.pyc
