@@ -62,10 +62,11 @@ Here are all messages from the past {days} days:
 {transcript}
 
 Produce a structured weekly summary focused on {description}. Include these sections:
-1. **Top Themes** - the 3-5 main topics members discussed
-2. **Common Questions** - questions that came up frequently or went unanswered
-3. **Content Opportunities** - topics that could become posts, videos, or resources
-4. **Suggested Replies** - specific threads that deserve a direct response
+1. **Top Themes** - the 3-5 main topics members discussed this week
+2. **Pain Points & Questions** - what are members struggling with, confused about, or asking repeatedly? What went unanswered? Be specific about the friction.
+3. **CyberSeek.org Opportunities** - based on the pain points above, how could a career resource like CyberSeek.org (job role data, salary ranges, skill gap tools, regional demand maps) directly help? Name the specific feature or data type that maps to each pain point.
+4. **Blog Post Topics** - 3-5 specific post titles or video ideas that would directly address what this audience is asking. Make them concrete and searchable.
+5. **Suggested Replies** - specific threads or questions that deserve a direct response from the team
 
 Be concise and actionable."""
 
